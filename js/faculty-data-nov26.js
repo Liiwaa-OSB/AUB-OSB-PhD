@@ -144,12 +144,12 @@ window.FACULTY_DATA = [
     "profile": "https://www.aub.edu.lb/pages/profile.aspx?memberId=kf09"
   },
   {
-    "name": "Rola Gergess",
+    "name": "Roula Gerges Abou Rjeily",
     "role": "Senior lecturer",
     "email": "rg52@aub.edu.lb",
-    "interests": "Entrepreneurship; diversity and inclusion;",
+    "interests": "",
     "track": "mme",
-    "photo": "https://www.aub.edu.lb/osb/Faculty%20Pictures/rola%20chami%20updated%20.png",
+    "photo": "https://www.aub.edu.lb/osb/Faculty%20Pictures/Roula%20Gergess%20MME.png",
     "profile": "https://www.aub.edu.lb/pages/profile.aspx?MemberId=rg52"
   },
   {
